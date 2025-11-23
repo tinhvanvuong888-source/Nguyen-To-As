@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyên tố As (Asen)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom right, #e6f7ff, #ffffff);
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            background: #ffffff;
+            max-width: 900px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            text-align: center;
+            color: #1a73e8;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .symbol-box {
+            font-size: 60px;
+            font-weight: 600;
+            text-align: center;
+            width: 120px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 15px;
+            background: #1a73e8;
+            color: white;
+            box-shadow: 0 5px 15px rgba(26,115,232,0.4);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            width: 30%;
+            background: #f0f4ff;
+            font-weight: 600;
+            color: #1a73e8;
+        }
+
+        tr:hover {
+            background: #f7faff;
+        }
+
+        .btn-box {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 10px 18px;
+            margin: 8px;
+            border: none;
+            border-radius: 8px;
+            background: #1a73e8;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #1358c1;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Nguyên tố As – Asen (Arsenic)</h1>
+    <div class="symbol-box">As</div>
+
+    <table>
+        <tr><th>Tên tiếng Việt</th><td>Asen</td></tr>
+        <tr><th>Tên tiếng Anh</th><td>Arsenic</td></tr>
+        <tr><th>Phiên âm</th><td>/ˈɑːsɛnɪk/</td></tr>
+        <tr><th>Số thứ tự ô</th><td>33</td></tr>
+        <tr><th>Nguyên tử khối</th><td>74.922 u</td></tr>
+        <tr><th>Độ âm điện</th><td>2.18</td></tr>
+        <tr><th>Nhóm</th><td>VA (Nhóm A)</td></tr>
+        <tr><th>Chu kì</th><td>4</td></tr>
+        <tr><th>Cấu hình electron</th><td>1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p³</td></tr>
+        <tr><th>Số oxi hoá</th><td>-3, +3, +5</td></tr>
+        <tr>
+            <th>Tính chất vật lý</th>
+            <td>
+                • Là chất rắn, màu xám hoặc bạc<br>
+                • Dễ dàng hòa tan trong axit, tạo thành dung dịch As³⁺<br>
+                • Không tan trong nước
+            </td>
+        </tr>
+
+        <tr>
+            <th>Tính chất hóa học</th>
+            <td>
+                • Asen dễ dàng phản ứng với oxi tạo ra As₂O₃<br>
+                • Có thể tạo hợp chất với các kim loại, đặc biệt là kẽm và đồng<br>
+                • Là một chất độc mạnh
+            </td>
+        </tr>
+
+        <tr>
+            <th>Ứng dụng</th>
+            <td>
+                • Được sử dụng trong sản xuất thuốc trừ sâu<br>
+                • Dùng trong công nghiệp bán dẫn<br>
+                • Làm vật liệu quang học
+            </td>
+        </tr>
+
+        <tr>
+            <th>Phương trình phản ứng</th>
+            <td>
+                4As + 3O₂ → 2As₂O₃ (Phản ứng với oxi)<br>
+                As + 3HCl → AsCl₃ (Phản ứng với axit clohidric)
+            </td>
+        </tr>
+    </table>
+
+    <div class="btn-box">
+        <button onclick="speak('Arsenic', 'en-GB')">Phát âm Anh – Anh</button>
+        <button onclick="speak('Arsenic', 'en-US')">Phát âm Anh – Mỹ</button>
+        <button onclick="speak('Asen', 'vi-VN')">Phát âm Tiếng Việt</button>
+    </div>
+</div>
+
+<script>
+function speak(text, lang) {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang;
+    speechSynthesis.speak(u);
+}
+</script>
+
+</body>
+</html>
